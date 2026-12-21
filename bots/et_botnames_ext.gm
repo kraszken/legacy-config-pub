@@ -55,7 +55,7 @@ AxisBots["Fullthrottle"] = t;
 
 // Medics
 t = { class=CLASS.MEDIC, weapon=0, profile="" };
-AxisBots["giehate"] = t;
+AxisBots["ghtczenko"] = t;
 AxisBots["Rzydaff"] = t;
 AxisBots["Aimless"] = t;
 AxisBots["Blackadder"] = t;
