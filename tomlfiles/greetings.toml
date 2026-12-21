@@ -1,7 +1,23 @@
 [[level]]
 level    = 0
-greeting = "Welcome ^7[N]^9!"
+greeting = "^7Welcome, ^1[N]^7! Your level: ^2Guest ^7(0)."
 
-[[user]]
-guid     = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
-greeting = "Welcome the console!"
+[[level]]
+level    = 1
+greeting = "^7Welcome, ^1[N]^7! Your level: ^2Regular ^7(1)."
+
+[[level]]
+level    = 2
+greeting = "^7Welcome, ^1[N]^7! Your level: ^2VIP ^7(2)."
+
+[[level]]
+level    = 3
+greeting = "^7Welcome, ^1[N]^7! Your level: ^2Admin ^7(3)."
+
+[[level]]
+level    = 4
+greeting = "^7Welcome, ^1[N]^7! Your level: ^2Senior Admin ^7(4)."
+
+[[level]]
+level    = 5
+greeting = "^7Welcome, ^1[N]^7! Your level: ^2Server Owner ^7(5)."

@@ -1,4 +1,3 @@
 [[banner]]
-welcome = false
-text    = "Visit https://polandetlegacy.com/"
-
+welcome = true
+text    = "^7Welcome! ^1Objectives are disabled^7 on this server."

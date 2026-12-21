@@ -33,8 +33,8 @@ maxrenames = 80
 
 [balancer]
 mindif = 2
-maxdif = 5
-selection = 0
+maxdif = 0
+selection = 2
 interval = 30
 
 [game]
@@ -45,17 +45,21 @@ timeout = 0
 restricted = []
 
 [banners]
-file = "tomfiles/banners.toml"
+file = "banners.toml"
 interval = 120
 random = 1
 area = 3
 
 [rules]
+file = "rules.toml"
 
 [greetings]
-file = ""
+file = "greetings.toml"
 area = 3
 bots = 1
 
 [sprees]
-messages = 1
+file = ""
+messages = 0
+sounds = 0
+records = 0
