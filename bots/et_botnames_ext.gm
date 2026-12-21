@@ -25,53 +25,29 @@ global AlliedBotPrefix = BotPrefix;
 
 // Covert Ops
 t = { class=CLASS.COVERTOPS, weapon=0, profile="" };
-AxisBots["Walter"] = t;
-AxisBots["Fred"] = t;
-AxisBots["Morgan"] = t;
-AxisBots["Lawrence"] = t;
-AxisBots["Richard"] = t;
-AxisBots["Michael"] = t;
-AxisBots["Brad"] = t;
+AxisBots["mientas"] = t;
+AxisBots["kurwignat"] = t;
 
 // Engineers
 t = { class=CLASS.ENGINEER, weapon=0, profile="" };
-AxisBots["George"] = t;
-AxisBots["Anton"] = t;
-AxisBots["Monty"] = t;
-AxisBots["Bean"] = t;
-AxisBots["Sean"] = t;
-AxisBots["Backfire"] = t;
 AxisBots["JorGuś"] = t;
+AxisBots["Gołąb"] = t;
 
 // Field Ops
 t = { class=CLASS.FIELDOPS, weapon=0, profile="" };
 AxisBots["Wanhaomena"] = t;
 AxisBots["Słanidius"] = t;
-AxisBots["Nohope"] = t;
-AxisBots["Hitnrun"] = t;
-AxisBots["Missnrun"] = t;
-AxisBots["Oysterhead"] = t;
-AxisBots["Fullthrottle"] = t;
 
 // Medics
 t = { class=CLASS.MEDIC, weapon=0, profile="" };
 AxisBots["ghtczenko"] = t;
 AxisBots["Rzydaff"] = t;
-AxisBots["Aimless"] = t;
-AxisBots["Blackadder"] = t;
-AxisBots["Newbie"] = t;
-AxisBots["Cledus"] = t;
-AxisBots["Chimichanga"] = t;
 
 // Soldiers
 t = { class=CLASS.SOLDIER, weapon=0, profile="" };
-AxisBots["Razor"] = t;
-AxisBots["Tanz"] = t;
-AxisBots["Vic"] = t;
-AxisBots["Malin"] = t;
-AxisBots["Thor"] = t;
-AxisBots["Grog"] = t;
-AxisBots["Drago"] = t;
+AxisBots["Antonii'"] = t;
+AxisBots["sMi"] = t;
+
 
 /////////////////////////////////////////////////////////////////////
 // Allied Bots
@@ -79,49 +55,28 @@ AxisBots["Drago"] = t;
 // Covert Ops
 t = { class=CLASS.COVERTOPS, weapon=0, profile="" };
 AlliedBots["sraken"] = t;
-AlliedBots["Brohn"] = t;
-AlliedBots["Ivor"] = t;
-AlliedBots["Gordac"] = t;
-AlliedBots["Bortack"] = t;
+AlliedBots["l1So"] = t;
 
 // Engineers
 t = { class=CLASS.ENGINEER, weapon=0, profile="" };
 AlliedBots["Sajlent"] = t;
 AlliedBots["Skajlajn"] = t;
-AlliedBots["Garbok"] = t;
-AlliedBots["Korv"] = t;
-AlliedBots["Vokur"] = t;
-AlliedBots["Gali"] = t;
-AlliedBots["Najt"] = t;
 
 // Field Ops
 t = { class=CLASS.FIELDOPS, weapon=0, profile="" };
 AlliedBots["WóT"] = t;
 AlliedBots["muuhau"] = t;
 AlliedBots["siusiAk"] = t;
-AlliedBots["Argo"] = t;
-AlliedBots["Milius"] = t;
-AlliedBots["Vera"] = t;
 
 // Medics
 t = { class=CLASS.MEDIC, weapon=0, profile="" };
-AlliedBots["KOlbaa"] = t;
 AlliedBots["brAhi"] = t;
-AlliedBots["Royen"] = t;
-AlliedBots["Kaolin"] = t;
-AlliedBots["Nandet"] = t;
-AlliedBots["Nundak"] = t;
-AlliedBots["Ryver"] = t;
+AlliedBots["h3o"] = t;
 
 // Soldiers
 t = { class=CLASS.SOLDIER, weapon=0, profile="" };
 AlliedBots["Relołd"] = t;
-AlliedBots["Najt"] = t;
-AlliedBots["Amadi"] = t;
 AlliedBots["Zarna"] = t;
-AlliedBots["PillowPants"] = t;
-AlliedBots["ListerFiend"] = t;
-AlliedBots["Ilikechocmilk"] = t;
 
 /////////////////////////////////////////////////////////////////////
 // Overflow bots - used if no bots left for team / class desired
